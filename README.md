@@ -95,7 +95,7 @@ Logs are written to `logs/trades_{ticker}.msgpack` and `logs/general_{ticker}.ms
 
 `readmsgpack.py` is a full script to summarize all previously logged trades. It attempts to skip duplicate logged trades by checking if the price has changed between snapshots.
 
-### example code to read individual logs
+### Example code to read individual logs
 ```python
 import msgpack, json
 
